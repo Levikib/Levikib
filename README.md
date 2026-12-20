@@ -28,7 +28,7 @@ Founder of **Makeja Homes** (property management SaaS, live in production) and *
 
 ### 🔴 Live in Production
 
-#### [Makeja Homes](https://github.com/Levikib/makeja-homes) — Multi-tenant Property Management SaaS
+#### [Makeja Homes](https://makejahomes.co.ke) — Multi-tenant Property Management SaaS
 > 170+ residential units · KSH 1.5M+ in monthly transactions · Solo-built from zero
 
 - **Paystack payment engine** — webhook verification, tenant billing, auto-receipts via Resend
